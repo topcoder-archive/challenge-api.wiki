@@ -8,6 +8,6 @@ Create a challenge now looks like this:
   "trackId": "uuid",
   "status": "New",
   "timelineTemplateId": "",
-  "phases": [],
+  "phases": []
 }
 ```
