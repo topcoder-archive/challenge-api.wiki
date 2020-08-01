@@ -1,5 +1,7 @@
-1. `GET /challenge-tracks?isActive=true`
-2. `GET /challenge-types?isActive=true`
+Types were simplified, and Tracks are now an actual API object:
+All Tracks and All Types can be cross-linked, so now just:
+1. `GET /v5/challenge-tracks?isActive=true`
+2. `GET /v5/challenge-types?isActive=true`
 
 Create a challenge now looks like this:
 ```json
