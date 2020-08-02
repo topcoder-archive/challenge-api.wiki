@@ -13,3 +13,6 @@ Create a challenge now looks like this:
   "phases": []
 }
 ```
+
+Thomas created a postman collection to show how to create all the current v5 challenge types:
+https://github.com/topcoder-platform/challenge-api/tree/develop/docs/test%20challenge%20creation
